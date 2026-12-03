@@ -453,7 +453,7 @@ section[id] {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("/imagens/imagemdefundomelhorada.png");
+  background-image: url("/imagens/imagemdefundomelhorada.webp");
   background-size: cover;
   background-position: right bottom;
   z-index: 0;

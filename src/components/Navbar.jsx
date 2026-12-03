@@ -71,7 +71,7 @@ export default function Navbar() {
   return (
     <nav className={`navbar${menuOpen ? ' active' : ''}`} ref={navbarRef}>
       <div className="logo">
-        <img src="/imagens/Manu Maia (Vídeo).gif" className="logo-gif" alt="Logo animada" />
+        <img src="/imagens/logo-animado.webp" className="logo-gif" alt="Logo animada" />
       </div>
 
       <div className="nav-pill" ref={navRef}>

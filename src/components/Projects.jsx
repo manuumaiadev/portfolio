@@ -6,11 +6,11 @@ import ProjectStory from './ProjectStory'
 // Metadados que não mudam por idioma — imagem, techs, tipo (web x app) e link.
 // type: 'app' mostra o celular em destaque no card e na story; 'web' mostra o navegador.
 const projectMeta = [
-  { img: '/imagens/frontbeka.png', alt: 'Beka, assistente virtual com IA', techs: ['Python', 'IA', 'API', 'WhatsApp'], type: 'web', orcType: 'apps', link: null },
-  { img: '/imagens/frontsistemahidraul.png', alt: 'Sistema Hidrauldiesel', techs: ['HTML', 'CSS', 'JavaScript'], type: 'web', orcType: 'sistemas', link: 'https://github.com/manuumaiadev/sistema-hidrauldiesel' },
-  { img: '/imagens/frontclinicaodonto.png', alt: 'Site Renova Odonto', techs: ['HTML', 'CSS', 'JavaScript'], type: 'web', orcType: 'sites', link: 'https://github.com/manuumaiadev/site-renovaodonto' },
-  { img: '/imagens/frontlojaderoupas.png', alt: 'Site Loja de Roupas', techs: ['HTML', 'CSS', 'JavaScript'], type: 'web', orcType: 'sites', link: 'https://github.com/manuumaiadev/lojaderoupa' },
-  { img: '/imagens/fronthidrauldiesel.png', alt: 'Site Hidrauldiesel', techs: ['HTML', 'CSS'], type: 'web', orcType: 'sites', link: 'https://github.com/manuumaiadev/sitehidrauldiesel' },
+  { img: '/imagens/frontbeka.webp', alt: 'Beka, assistente virtual com IA', techs: ['Python', 'IA', 'API', 'WhatsApp'], type: 'web', orcType: 'apps', link: null },
+  { img: '/imagens/frontsistemahidraul.webp', alt: 'Sistema Hidrauldiesel', techs: ['HTML', 'CSS', 'JavaScript'], type: 'web', orcType: 'sistemas', link: 'https://github.com/manuumaiadev/sistema-hidrauldiesel' },
+  { img: '/imagens/frontclinicaodonto.webp', alt: 'Site Renova Odonto', techs: ['HTML', 'CSS', 'JavaScript'], type: 'web', orcType: 'sites', link: 'https://github.com/manuumaiadev/site-renovaodonto' },
+  { img: '/imagens/frontlojaderoupas.webp', alt: 'Site Loja de Roupas', techs: ['HTML', 'CSS', 'JavaScript'], type: 'web', orcType: 'sites', link: 'https://github.com/manuumaiadev/lojaderoupa' },
+  { img: '/imagens/fronthidrauldiesel.webp', alt: 'Site Hidrauldiesel', techs: ['HTML', 'CSS'], type: 'web', orcType: 'sites', link: 'https://github.com/manuumaiadev/sitehidrauldiesel' },
 ]
 
 // A trilha desliza sozinha conforme o mouse se aproxima da borda esquerda ou

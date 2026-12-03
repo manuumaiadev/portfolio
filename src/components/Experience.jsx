@@ -19,7 +19,7 @@ export default function Experience() {
             <div className="history-profile">
               <div className="history-photo-col">
                 <div className="history-photo">
-                  <img src="/imagens/manupc.png" alt="Manuella Maia" loading="lazy" />
+                  <img src="/imagens/manupc.webp" alt="Manuella Maia" loading="lazy" />
                 </div>
                 <span className="history-meta-name">Manuella Maia</span>
                 <a href="/curriculo-manuella-maia.pdf" download className="download-btn">
