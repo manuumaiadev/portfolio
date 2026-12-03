@@ -81,7 +81,7 @@ const t = {
       },
       sistemas: {
         tag: 'POR QUE INVESTIR',
-        subtitle: 'Planilhas e processos manuais custam tempo e geram erros — um sistema resolve isso.',
+        subtitle: 'Planilhas e processos manuais custam tempo e geram erros. Um sistema resolve isso.',
         negativeTitle: 'Sem um sistema, você...',
         negativeItems: [
           'Perde tempo com controles manuais e planilhas',
@@ -202,13 +202,13 @@ const t = {
       techTitle: 'Linguagens & Tecnologias',
       historyTitle: 'Minha História',
       history: [
-        'Desenvolvedora front-end com background em gestão financeira, administração e marketing digital — atuo também como usuária final dos sistemas que construo, o que me torna mais criteriosa no que entrego.',
-        'Aplico o que aprendo no dia a dia da empresa da minha família, criando soluções reais. Conclui minha formação na Harve Escola de Tecnologia com Certificado Black e sigo em busca da minha primeira oportunidade como desenvolvedora júnior — sempre disposta a aprender, testar novas tecnologias e evoluir a cada projeto que construo.',
+        'Sou desenvolvedora full stack e crio projetos completos, da interface que o cliente vê até o back-end, o banco de dados e as integrações que fazem tudo funcionar. Antes da programação, trabalhei com gestão financeira, administração e marketing digital, por isso entendo o lado do negócio e não só o código.',
+        'Também sou usuária final dos sistemas que construo: aplico o que aprendo no meu dia a dia, na empresa onde trabalho, com soluções reais como o sistema de gestão que organiza ordens de serviço e finanças. Sigo evoluindo a cada projeto, sempre disposta a aprender e testar novas tecnologias.',
       ],
       experiences: [
         { title: 'Empreendedora / Empresária', period: '2018 – 2022', desc: 'Gestão de negócio próprio, liderança, atendimento ao cliente e tomada de decisões estratégicas.' },
         { title: 'Analista de Sistemas & Processos', period: '2023 – Presente', desc: 'Mapeamento e melhoria de processos, análise de dados e otimização de fluxos internos.' },
-        { title: 'Desenvolvedora Front-End', period: '2024 – Presente', desc: 'Desenvolvimento de interfaces modernas, responsivas e focadas na experiência do usuário.' },
+        { title: 'Desenvolvedora Full Stack', period: '2024 – Presente', desc: 'Desenvolvimento de sites, aplicativos e sistemas web completos, do front-end ao back-end, com banco de dados e integrações.' },
       ],
       softSkills: [
         { label: 'Liderança & Gestão', desc: 'Coordenei equipes e processos em diferentes contextos' },
@@ -237,7 +237,7 @@ const t = {
       ctaSimilar: 'Quero algo assim',
       nextProject: 'Próximo',
       items: [
-        { title: 'Beka — Virtual Assistant', category: 'Assistente com IA', desc: 'Assistente virtual com inteligência artificial para atendimento automatizado, resposta a dúvidas frequentes e qualificação de leads via WhatsApp e site.', status: 'Em desenvolvimento', steps: ['Recebe a dúvida', 'Responde com IA', 'Qualifica o lead', 'Encaminha pro WhatsApp'] },
+        { title: 'Beka: Assistente Virtual', category: 'Assistente com IA', desc: 'Assistente virtual com inteligência artificial para atendimento automatizado, resposta a dúvidas frequentes e qualificação de leads via WhatsApp e site.', status: 'Em desenvolvimento', steps: ['Recebe a dúvida', 'Responde com IA', 'Qualifica o lead', 'Encaminha pro WhatsApp'] },
         { title: 'Sistema Hidrauldiesel', category: 'Sistema de Gestão', desc: 'Sistema web de gestão para oficina mecânica com controle de ordens de serviço, clientes, veículos, peças e painel administrativo.', status: 'Em desenvolvimento', steps: ['Abre a OS', 'Vincula peças', 'Acompanha no painel', 'Consulta histórico'] },
         { title: 'Renova Odontologia', category: 'Site Institucional', desc: 'Clínica de odontologia especializada precisava de presença digital profissional. Site com apresentação de serviços, equipe e contato direto com pacientes.', steps: ['Apresenta a clínica', 'Mostra os serviços', 'Apresenta a equipe', 'Facilita o contato'] },
         { title: 'Loja de Roupas', category: 'E-commerce Visual', desc: 'Loja online com vitrine digital elegante. Landing page com catálogo visual, identidade de marca e compra via WhatsApp.', steps: ['Mostra a vitrine', 'Apresenta o catálogo', 'Reforça a marca', 'Compra pelo WhatsApp'] },
@@ -316,11 +316,11 @@ const t = {
     },
 
     footer: {
-      desc: 'Desenvolvedora Front-End especializada em interfaces modernas, performance e experiência do usuário.',
+      desc: 'Desenvolvedora Full Stack especializada em sites, aplicativos e sistemas web completos, do design ao back-end.',
       navTitle: 'Navegação',
       navLinks: ['Início', 'Serviços', 'Trajetória', 'Projetos', 'Depoimentos', 'FAQ'],
       contactTitle: 'Contato',
-      copyright: '© 2026 Manuella Maia — Todos os direitos reservados',
+      copyright: '© 2026 Manuella Maia. Todos os direitos reservados',
       backTop: 'Voltar ao topo',
     },
 
@@ -335,7 +335,7 @@ const t = {
       typeLabels: ['Sites', 'Apps', 'Sistemas', 'Agente de IA', 'Manutenção'],
       typeDescriptions: [
         'Páginas institucionais e landing pages para apresentar sua marca, produtos ou serviços. Funcionam em qualquer navegador, sem precisar instalar nada, e se adaptam perfeitamente a computadores, tablets e celulares. Ideal para quem precisa de presença digital rápida e profissional.',
-        'Aplicações web interativas, com login, dados dinâmicos e fluxos personalizados para o seu negócio. Diferente de um site, o usuário interage e gera informação em tempo real — tudo direto no navegador, sem passar por loja de aplicativos, e compatível com computadores, tablets e smartphones.',
+        'Aplicações web interativas, com login, dados dinâmicos e fluxos personalizados para o seu negócio. Diferente de um site, o usuário interage e gera informação em tempo real, tudo direto no navegador, sem passar por loja de aplicativos, e compatível com computadores, tablets e smartphones.',
         'Painéis internos para gerenciar processos, equipes e dados da sua operação. Podem se integrar a outros sistemas, planilhas e bancos de dados existentes, com controle de acesso por perfil de usuário e relatórios para decisões mais rápidas.',
         'Um assistente com inteligência artificial que atende seus clientes no WhatsApp da empresa, 24 horas por dia. Ele responde dúvidas frequentes, agenda horários e coleta informações, e passa a conversa para você quando o caso pede uma pessoa.',
         'Correções, atualizações e melhorias em sites e sistemas que já estão no ar. Tudo começa com uma análise do projeto, para eu dizer com clareza o que dá para fazer, o prazo e o valor.',
@@ -469,7 +469,7 @@ const t = {
       },
       sistemas: {
         tag: 'WHY INVEST',
-        subtitle: 'Spreadsheets and manual processes cost time and cause errors — a system fixes that.',
+        subtitle: 'Spreadsheets and manual processes cost time and cause errors. A system fixes that.',
         negativeTitle: 'Without a system, you...',
         negativeItems: [
           'Waste time on manual controls and spreadsheets',
@@ -590,13 +590,13 @@ const t = {
       techTitle: 'Languages & Technologies',
       historyTitle: 'My Story',
       history: [
-        'Front-end developer with a background in financial management, administration and digital marketing — I’m also the end user of the systems I build, which makes me more thorough in what I deliver.',
-        'I put what I learn into practice at my family’s company, building real solutions. I completed my training at Harve Escola de Tecnologia with a Certificado Black, and I’m looking for my first opportunity as a junior developer — always ready to learn, try new technologies and grow with every project I build.',
+        'I am a full stack developer and I build complete projects, from the interface your customers see to the back-end, database and integrations that make everything work. Before programming, I worked in financial management, administration and digital marketing, so I understand the business side and not just the code.',
+        'I am also the end user of the systems I build: I put what I learn into practice every day at the company where I work, with real solutions like the management system that organizes service orders and finances. I keep growing with every project, always ready to learn and try new technologies.',
       ],
       experiences: [
         { title: 'Entrepreneur / Business Owner', period: '2018 – 2022', desc: 'Own business management, leadership, customer service and strategic decision-making.' },
         { title: 'Systems & Process Analyst', period: '2023 – Present', desc: 'Process mapping and improvement, data analysis and internal flow optimization.' },
-        { title: 'Front-End Developer', period: '2024 – Present', desc: 'Development of modern, responsive interfaces focused on user experience.' },
+        { title: 'Full Stack Developer', period: '2024 – Present', desc: 'Development of complete websites, apps and web systems, from front-end to back-end, with databases and integrations.' },
       ],
       softSkills: [
         { label: 'Leadership & Management', desc: 'Coordinated teams and processes in different contexts' },
@@ -625,7 +625,7 @@ const t = {
       ctaSimilar: 'I want something like this',
       nextProject: 'Next',
       items: [
-        { title: 'Beka — Virtual Assistant', category: 'AI Assistant', desc: 'Virtual assistant with artificial intelligence for automated service, FAQ responses and lead qualification via WhatsApp and website.', status: 'In development', steps: ['Receives the question', 'Replies with AI', 'Qualifies the lead', 'Hands off to WhatsApp'] },
+        { title: 'Beka: Virtual Assistant', category: 'AI Assistant', desc: 'Virtual assistant with artificial intelligence for automated service, FAQ responses and lead qualification via WhatsApp and website.', status: 'In development', steps: ['Receives the question', 'Replies with AI', 'Qualifies the lead', 'Hands off to WhatsApp'] },
         { title: 'Hidrauldiesel System', category: 'Management System', desc: 'Web management system for a mechanic shop with control of service orders, customers, vehicles, parts and admin panel.', status: 'In development', steps: ['Opens the work order', 'Links parts', 'Tracks on the dashboard', 'Checks history'] },
         { title: 'Renova Dentistry', category: 'Institutional Website', desc: 'A specialized dental clinic needed professional digital presence. Website showcasing services, team and direct patient contact.', steps: ['Presents the clinic', 'Shows the services', 'Introduces the team', 'Makes contact easy'] },
         { title: 'Clothing Store', category: 'Visual E-commerce', desc: 'Online store with elegant digital storefront. Landing page with visual catalog, brand identity and purchase via WhatsApp.', steps: ['Shows the storefront', 'Presents the catalog', 'Reinforces the brand', 'Buy via WhatsApp'] },
@@ -704,11 +704,11 @@ const t = {
     },
 
     footer: {
-      desc: 'Front-End Developer specialized in modern interfaces, performance and user experience.',
+      desc: 'Full Stack Developer specialized in complete websites, apps and web systems, from design to back-end.',
       navTitle: 'Navigation',
       navLinks: ['Home', 'Services', 'Journey', 'Projects', 'Testimonials', 'FAQ'],
       contactTitle: 'Contact',
-      copyright: '© 2026 Manuella Maia — All rights reserved',
+      copyright: '© 2026 Manuella Maia. All rights reserved',
       backTop: 'Back to top',
     },
 
@@ -723,7 +723,7 @@ const t = {
       typeLabels: ['Sites', 'Apps', 'Systems', 'AI Agent', 'Maintenance'],
       typeDescriptions: [
         'Institutional pages and landing pages that present your brand, products or services. They work in any browser with no installation needed, and adapt perfectly to computers, tablets and phones. Ideal for a fast, professional digital presence.',
-        'Interactive web applications with login, dynamic data and custom flows built around your business. Unlike a website, the user interacts and generates data in real time — all straight from the browser, no app store required, and compatible with computers, tablets and smartphones.',
+        'Interactive web applications with login, dynamic data and custom flows built around your business. Unlike a website, the user interacts and generates data in real time, all straight from the browser, no app store required, and compatible with computers, tablets and smartphones.',
         'Internal dashboards to manage your business processes, teams and data. They can integrate with other systems, spreadsheets and existing databases, with role-based access control and reports for faster decisions.',
         'An AI assistant that serves your customers on your company\'s WhatsApp, 24 hours a day. It answers common questions, books appointments and collects information, and hands the conversation to you when a person is needed.',
         'Fixes, updates and improvements to websites and systems that are already live. It all starts with a project analysis, so I can tell you clearly what can be done, the timeline and the price.',
@@ -857,7 +857,7 @@ const t = {
       },
       sistemas: {
         tag: 'POR QUÉ INVERTIR',
-        subtitle: 'Hojas de cálculo y procesos manuales cuestan tiempo y generan errores — un sistema resuelve esto.',
+        subtitle: 'Hojas de cálculo y procesos manuales cuestan tiempo y generan errores. Un sistema resuelve esto.',
         negativeTitle: 'Sin un sistema, tú...',
         negativeItems: [
           'Pierdes tiempo con controles manuales y hojas de cálculo',
@@ -981,13 +981,13 @@ const t = {
       techTitle: 'Lenguajes & Tecnologías',
       historyTitle: 'Mi Historia',
       history: [
-        'Desarrolladora front-end con background en gestión financiera, administración y marketing digital — también soy usuaria final de los sistemas que construyo, lo que me hace más rigurosa con lo que entrego.',
-        'Aplico lo que aprendo en la empresa de mi familia, creando soluciones reales. Completé mi formación en Harve Escola de Tecnologia con Certificado Black y sigo buscando mi primera oportunidad como desarrolladora júnior — siempre dispuesta a aprender, probar nuevas tecnologías y crecer con cada proyecto que construyo.',
+        'Soy desarrolladora full stack y creo proyectos completos, desde la interfaz que ve el cliente hasta el back-end, la base de datos y las integraciones que hacen que todo funcione. Antes de la programación trabajé en gestión financiera, administración y marketing digital, por eso entiendo el lado del negocio y no solo el código.',
+        'También soy usuaria final de los sistemas que construyo: aplico lo que aprendo en mi día a día, en la empresa donde trabajo, con soluciones reales como el sistema de gestión que organiza órdenes de servicio y finanzas. Sigo creciendo con cada proyecto, siempre dispuesta a aprender y probar nuevas tecnologías.',
       ],
       experiences: [
         { title: 'Emprendedora / Empresaria', period: '2018 – 2022', desc: 'Gestión de negocio propio, liderazgo, atención al cliente y toma de decisiones estratégicas.' },
         { title: 'Analista de Sistemas & Procesos', period: '2023 – Presente', desc: 'Mapeo y mejora de procesos, análisis de datos y optimización de flujos internos.' },
-        { title: 'Desarrolladora Front-End', period: '2024 – Presente', desc: 'Desarrollo de interfaces modernas, responsivas y centradas en la experiencia del usuario.' },
+        { title: 'Desarrolladora Full Stack', period: '2024 – Presente', desc: 'Desarrollo de sitios, aplicaciones y sistemas web completos, del front-end al back-end, con bases de datos e integraciones.' },
       ],
       softSkills: [
         { label: 'Liderazgo & Gestión', desc: 'Coordiné equipos y procesos en distintos contextos' },
@@ -1016,7 +1016,7 @@ const t = {
       ctaSimilar: 'Quiero algo así',
       nextProject: 'Siguiente',
       items: [
-        { title: 'Beka — Asistente Virtual', category: 'Asistente con IA', desc: 'Asistente virtual con inteligencia artificial para atención automatizada, respuesta a preguntas frecuentes y calificación de leads vía WhatsApp y sitio web.', status: 'En desarrollo', steps: ['Recibe la duda', 'Responde con IA', 'Califica el lead', 'Deriva a WhatsApp'] },
+        { title: 'Beka: Asistente Virtual', category: 'Asistente con IA', desc: 'Asistente virtual con inteligencia artificial para atención automatizada, respuesta a preguntas frecuentes y calificación de leads vía WhatsApp y sitio web.', status: 'En desarrollo', steps: ['Recibe la duda', 'Responde con IA', 'Califica el lead', 'Deriva a WhatsApp'] },
         { title: 'Sistema Hidrauldiesel', category: 'Sistema de Gestión', desc: 'Sistema web de gestión para taller mecánico con control de órdenes de servicio, clientes, vehículos, piezas y panel administrativo.', status: 'En desarrollo', steps: ['Abre la orden', 'Vincula piezas', 'Sigue en el panel', 'Consulta historial'] },
         { title: 'Renova Odontología', category: 'Sitio Institucional', desc: 'Clínica dental especializada que necesitaba presencia digital profesional. Sitio con presentación de servicios, equipo y contacto directo con pacientes.', steps: ['Presenta la clínica', 'Muestra los servicios', 'Presenta al equipo', 'Facilita el contacto'] },
         { title: 'Tienda de Ropa', category: 'E-commerce Visual', desc: 'Tienda online con elegante vitrina digital. Landing page con catálogo visual, identidad de marca y compra vía WhatsApp.', steps: ['Muestra la vitrina', 'Presenta el catálogo', 'Refuerza la marca', 'Compra por WhatsApp'] },
@@ -1095,11 +1095,11 @@ const t = {
     },
 
     footer: {
-      desc: 'Desarrolladora Front-End especializada en interfaces modernas, rendimiento y experiencia del usuario.',
+      desc: 'Desarrolladora Full Stack especializada en sitios, aplicaciones y sistemas web completos, del diseño al back-end.',
       navTitle: 'Navegación',
       navLinks: ['Inicio', 'Servicios', 'Trayectoria', 'Proyectos', 'Testimonios', 'FAQ'],
       contactTitle: 'Contacto',
-      copyright: '© 2026 Manuella Maia — Todos los derechos reservados',
+      copyright: '© 2026 Manuella Maia. Todos los derechos reservados',
       backTop: 'Volver arriba',
     },
 
@@ -1114,7 +1114,7 @@ const t = {
       typeLabels: ['Sitios', 'Apps', 'Sistemas', 'Agente de IA', 'Mantenimiento'],
       typeDescriptions: [
         'Páginas institucionales y landing pages que presentan tu marca, productos o servicios. Funcionan en cualquier navegador sin necesidad de instalar nada, y se adaptan perfectamente a computadoras, tablets y celulares. Ideales para una presencia digital rápida y profesional.',
-        'Aplicaciones web interactivas, con inicio de sesión, datos dinámicos y flujos personalizados para tu negocio. A diferencia de un sitio, el usuario interactúa y genera información en tiempo real — todo desde el navegador, sin pasar por tiendas de aplicaciones, y compatible con computadoras, tablets y smartphones.',
+        'Aplicaciones web interactivas, con inicio de sesión, datos dinámicos y flujos personalizados para tu negocio. A diferencia de un sitio, el usuario interactúa y genera información en tiempo real, todo desde el navegador, sin pasar por tiendas de aplicaciones, y compatible con computadoras, tablets y smartphones.',
         'Paneles internos para gestionar procesos, equipos y datos de tu operación. Pueden integrarse con otros sistemas, hojas de cálculo y bases de datos existentes, con control de acceso por perfil de usuario y reportes para decisiones más rápidas.',
         'Un asistente con inteligencia artificial que atiende a tus clientes en el WhatsApp de tu empresa, las 24 horas. Responde dudas frecuentes, agenda citas y recoge información, y te pasa la conversación cuando hace falta una persona.',
         'Correcciones, actualizaciones y mejoras en sitios y sistemas que ya están en línea. Todo empieza con un análisis del proyecto, para decirte con claridad qué se puede hacer, el plazo y el valor.',

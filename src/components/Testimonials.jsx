@@ -4,13 +4,13 @@ const testimonials = [
   {
     initials: 'CA',
     name: 'Carla Avelar',
-    role: 'Dona & Gestão — Hidrauldiesel',
+    role: 'Dona & Gestão, Hidrauldiesel',
     text: 'Ficamos muito satisfeitos com o resultado. O site transmite exatamente a seriedade da nossa empresa e já nos trouxe novos clientes. Profissionalismo do início ao fim.',
   },
   {
-    initials: 'HM',
-    name: 'Heitor Maia',
-    role: 'Gerente Financeiro — Hidrauldiesel',
+    initials: 'HS',
+    name: 'Heitor da Silva',
+    role: 'Gerente Financeiro, Hidrauldiesel',
     text: 'Estou acompanhando o desenvolvimento do sistema de ERP e os resultados já são visíveis. O controle de ordens de serviço e o painel financeiro vão transformar nossa operação. Projeto sério, entrega comprometida.',
   },
 ]
