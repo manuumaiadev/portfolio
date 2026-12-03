@@ -1,21 +1,17 @@
 import { useState, useEffect } from 'react'
+import { useLang } from '../i18n/LangContext'
+import tr from '../i18n/translations'
 
-const testimonials = [
-  {
-    initials: 'CA',
-    name: 'Carla Avelar',
-    role: 'Dona & Gestão, Hidrauldiesel',
-    text: 'Ficamos muito satisfeitos com o resultado. O site transmite exatamente a seriedade da nossa empresa e já nos trouxe novos clientes. Profissionalismo do início ao fim.',
-  },
-  {
-    initials: 'HS',
-    name: 'Heitor da Silva',
-    role: 'Gerente Financeiro, Hidrauldiesel',
-    text: 'Estou acompanhando o desenvolvimento do sistema de ERP e os resultados já são visíveis. O controle de ordens de serviço e o painel financeiro vão transformar nossa operação. Projeto sério, entrega comprometida.',
-  },
+// Nome e iniciais não mudam por idioma; cargo e texto vêm das traduções
+// (t[lang].testimonials.items), na mesma ordem.
+const people = [
+  { initials: 'CA', name: 'Carla Avelar' },
+  { initials: 'HS', name: 'Heitor da Silva' },
 ]
 
 export default function Testimonials() {
+  const { lang } = useLang()
+  const tt = tr[lang].testimonials
   const [active, setActive] = useState(0)
   const [visible, setVisible] = useState(true)
   const [isMobile, setIsMobile] = useState(typeof window !== 'undefined' && window.innerWidth <= 860)
@@ -37,12 +33,12 @@ export default function Testimonials() {
   // Auto-advance: reinicia o timer toda vez que `active` muda
   useEffect(() => {
     const timer = setTimeout(() => {
-      goTo((active + 1) % testimonials.length)
+      goTo((active + 1) % people.length)
     }, 6000)
     return () => clearTimeout(timer)
   }, [active])
 
-  const t = testimonials[active]
+  const t = { ...people[active], ...tt.items[active] }
 
   /* ── Inline styles ── */
   const s = {
@@ -122,24 +118,24 @@ export default function Testimonials() {
 
         {/* ESQUERDA */}
         <div style={s.left}>
-          <span className="section-tag" style={s.tag}>DEPOIMENTOS</span>
+          <span className="section-tag" style={s.tag}>{tt.tag}</span>
           <h2 style={s.h2}>
-            O que dizem os <span>clientes</span>
+            {tt.title} <span>{tt.titleSpan}</span>
           </h2>
           <p style={s.subtitle}>
-            A satisfação de quem confiou no meu trabalho é o melhor portfólio.
+            {tt.subtitle}
           </p>
           <div style={s.nav}>
             <button
               style={s.prevBtn}
-              aria-label="Anterior"
-              onClick={() => goTo((active - 1 + testimonials.length) % testimonials.length)}
+              aria-label={tt.prev}
+              onClick={() => goTo((active - 1 + people.length) % people.length)}
             >
               <i className="fa-solid fa-chevron-left" />
             </button>
             <div style={s.dots}>
-              {testimonials.map((_, i) => (
-                <button key={i} style={s.dot(i === active)} onClick={() => goTo(i)} aria-label={`Depoimento ${i + 1}`} />
+              {people.map((_, i) => (
+                <button key={i} style={s.dot(i === active)} onClick={() => goTo(i)} aria-label={`${tt.goTo} ${i + 1}`} />
               ))}
             </div>
           </div>

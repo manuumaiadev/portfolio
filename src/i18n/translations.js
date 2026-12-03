@@ -1,5 +1,17 @@
 const t = {
   PT: {
+    testimonials: {
+      tag: 'DEPOIMENTOS',
+      title: 'O que dizem os',
+      titleSpan: 'clientes',
+      subtitle: 'A satisfação de quem confiou no meu trabalho é o melhor portfólio.',
+      prev: 'Anterior',
+      goTo: 'Depoimento',
+      items: [
+        { role: 'Dona & Gestão, Hidrauldiesel', text: 'Ficamos muito satisfeitos com o resultado. O site transmite exatamente a seriedade da nossa empresa e já nos trouxe novos clientes. Profissionalismo do início ao fim.' },
+        { role: 'Gerente Financeiro, Hidrauldiesel', text: 'Estou acompanhando o desenvolvimento do sistema de ERP e os resultados já são visíveis. O controle de ordens de serviço e o painel financeiro vão transformar nossa operação. Projeto sério, entrega comprometida.' },
+      ],
+    },
     contact: {
       tag: 'CONTATO',
       title: 'Vamos',
@@ -353,21 +365,21 @@ const t = {
           { q: 'Eu preciso fornecer os textos e imagens?', a: 'Se você já tiver, ótimo! Se não, eu posso te orientar sobre o que é necessário ou podemos trabalhar juntos na criação do conteúdo estratégico que converte.' },
           { q: 'O site funciona bem em celulares?', a: 'Com certeza. Todos os meus projetos são 100% responsivos, adaptando-se perfeitamente a computadores, tablets e smartphones.' },
           { q: 'Como funciona a hospedagem e o domínio?', a: 'Eu te auxilio em todo o processo de compra do domínio e na escolha da melhor hospedagem, garantindo que o site fique no ar com segurança.' },
-          { q: 'Terei suporte após o site ser entregue?', a: 'Sim! Ofereço suporte por 7 dias após a entrega para garantir que tudo esteja funcionando como esperado e tirar qualquer dúvida que surja.' },
+          { q: 'Terei suporte após o site ser entregue?', a: 'Sim. Você tem 30 dias de suporte após a entrega: corrijo sem custo qualquer erro do que foi combinado e tiro suas dúvidas de uso. Mudanças e funcionalidades novas são orçadas à parte.' },
         ],
         apps: [
           { q: 'Quanto tempo leva para desenvolver um app?', a: 'O prazo varia com a complexidade das funcionalidades. Um app simples leva de 3 a 5 semanas, enquanto soluções mais completas podem levar de 6 a 10 semanas.' },
           { q: 'Preciso ter conta de usuário e login?', a: 'Sim, a maioria dos apps web inclui autenticação de usuários. Defino junto com você o fluxo de cadastro, login e permissões de acesso.' },
           { q: 'O app funciona bem em celulares e tablets?', a: 'Sim, desenvolvo interfaces responsivas que funcionam perfeitamente em qualquer dispositivo, sem precisar publicar em lojas de aplicativo.' },
           { q: 'Como funciona a hospedagem do app?', a: 'Cuido de toda a configuração de hospedagem e infraestrutura para que seu app fique disponível com segurança e performance.' },
-          { q: 'Terei suporte após a entrega do app?', a: 'Sim! Ofereço suporte por 7 dias após a entrega, além de podermos combinar manutenção contínua conforme a necessidade.' },
+          { q: 'Terei suporte após a entrega do app?', a: 'Sim. Você tem 30 dias de suporte após a entrega, com correção sem custo de qualquer erro do que foi combinado. Depois disso, podemos combinar manutenção contínua conforme a necessidade.' },
         ],
         sistemas: [
           { q: 'Quanto tempo leva para desenvolver um sistema?', a: 'Depende da complexidade dos módulos e integrações. Sistemas mais simples levam de 4 a 6 semanas; projetos com vários módulos podem levar de 2 a 3 meses.' },
           { q: 'É possível migrar meus dados de planilhas para o sistema?', a: 'Sim, posso estruturar a importação dos seus dados atuais para o novo sistema, evitando retrabalho na hora da virada.' },
           { q: 'O sistema controla diferentes níveis de acesso?', a: 'Sim, defino perfis de usuário com permissões específicas, garantindo que cada pessoa acesse apenas o que precisa.' },
           { q: 'Como funciona a hospedagem e a segurança dos dados?', a: 'Cuido da hospedagem e das boas práticas de segurança para manter os dados do seu negócio protegidos e disponíveis.' },
-          { q: 'Terei suporte após a entrega do sistema?', a: 'Sim! Ofereço suporte por 7 dias após a entrega e posso seguir dando manutenção conforme o sistema evolui.' },
+          { q: 'Terei suporte após a entrega do sistema?', a: 'Sim. Você tem 30 dias de suporte após a entrega, com correção sem custo de qualquer erro do que foi combinado. Depois disso, posso seguir dando manutenção conforme o sistema evolui.' },
         ],
         whatsapp: [
           { q: 'O agente funciona no número que eu já uso?', a: 'Na maioria dos casos, sim. Uso a API oficial do WhatsApp, da Meta, que evita bloqueios. Na conversa inicial verifico se o seu número pode ser usado ou se é melhor ter um número só para o atendimento.' },
@@ -388,6 +400,18 @@ const t = {
   },
 
   EN: {
+    testimonials: {
+      tag: 'TESTIMONIALS',
+      title: 'What my',
+      titleSpan: 'clients say',
+      subtitle: 'The satisfaction of those who trusted my work is the best portfolio.',
+      prev: 'Previous',
+      goTo: 'Testimonial',
+      items: [
+        { role: 'Owner & Manager, Hidrauldiesel', text: 'We are very happy with the result. The website conveys exactly how serious our company is, and it has already brought us new clients. Professional from start to finish.' },
+        { role: 'Financial Manager, Hidrauldiesel', text: 'I am following the development of the ERP system and the results are already visible. Service order control and the financial dashboard will transform our operation. A serious project with committed delivery.' },
+      ],
+    },
     contact: {
       tag: 'CONTACT',
       title: "Let's",
@@ -741,21 +765,21 @@ const t = {
           { q: 'Do I need to provide texts and images?', a: 'If you already have them, great! If not, I can guide you on what is needed or we can work together on creating strategic content that converts.' },
           { q: 'Does the website work well on mobile?', a: 'Absolutely. All my projects are 100% responsive, adapting perfectly to computers, tablets and smartphones.' },
           { q: 'How does hosting and domain work?', a: 'I assist you throughout the domain purchase process and in choosing the best hosting, ensuring your site stays online safely.' },
-          { q: 'Will I have support after the website is delivered?', a: 'Yes! I offer 7 days of support after delivery to ensure everything works as expected and answer any questions that arise.' },
+          { q: 'Will I have support after the website is delivered?', a: 'Yes. You get 30 days of support after delivery: I fix any bug in what we agreed on at no cost and answer your questions about using it. Changes and new features are quoted separately.' },
         ],
         apps: [
           { q: 'How long does it take to build an app?', a: 'It depends on the complexity of the features. A simple app takes 3 to 5 weeks, while more complete solutions can take 6 to 10 weeks.' },
           { q: 'Do I need user accounts and login?', a: 'Yes, most web apps include user authentication. I define the sign-up, login and access permission flow together with you.' },
           { q: 'Does the app work well on mobile and tablets?', a: 'Yes, I build responsive interfaces that work perfectly on any device, with no need to publish to app stores.' },
           { q: 'How does app hosting work?', a: 'I handle all the hosting and infrastructure setup so your app stays available securely and with good performance.' },
-          { q: 'Will I have support after the app is delivered?', a: 'Yes! I offer 7 days of support after delivery, and we can also arrange ongoing maintenance as needed.' },
+          { q: 'Will I have support after the app is delivered?', a: 'Yes. You get 30 days of support after delivery, with free fixes for any bug in what we agreed on. After that, we can arrange ongoing maintenance as needed.' },
         ],
         sistemas: [
           { q: 'How long does it take to build a system?', a: 'It depends on the complexity of the modules and integrations. Simpler systems take 4 to 6 weeks; projects with several modules can take 2 to 3 months.' },
           { q: 'Can I migrate my data from spreadsheets to the system?', a: 'Yes, I can structure the import of your current data into the new system, avoiding rework during the switch.' },
           { q: 'Does the system support different access levels?', a: 'Yes, I define user roles with specific permissions, ensuring each person accesses only what they need.' },
           { q: 'How does hosting and data security work?', a: 'I handle hosting and security best practices to keep your business data protected and available.' },
-          { q: 'Will I have support after the system is delivered?', a: 'Yes! I offer 7 days of support after delivery and can continue maintenance as the system evolves.' },
+          { q: 'Will I have support after the system is delivered?', a: 'Yes. You get 30 days of support after delivery, with free fixes for any bug in what we agreed on. After that, I can keep maintaining the system as it evolves.' },
         ],
         whatsapp: [
           { q: 'Does the agent work on the number I already use?', a: 'In most cases, yes. I use Meta\'s official WhatsApp API, which avoids bans. In our first conversation I check whether your number can be used or whether a dedicated support number is better.' },
@@ -776,6 +800,18 @@ const t = {
   },
 
   ES: {
+    testimonials: {
+      tag: 'TESTIMONIOS',
+      title: 'Lo que dicen los',
+      titleSpan: 'clientes',
+      subtitle: 'La satisfacción de quienes confiaron en mi trabajo es el mejor portafolio.',
+      prev: 'Anterior',
+      goTo: 'Testimonio',
+      items: [
+        { role: 'Dueña y Gestión, Hidrauldiesel', text: 'Quedamos muy satisfechos con el resultado. El sitio transmite exactamente la seriedad de nuestra empresa y ya nos trajo nuevos clientes. Profesionalismo de principio a fin.' },
+        { role: 'Gerente Financiero, Hidrauldiesel', text: 'Estoy siguiendo el desarrollo del sistema ERP y los resultados ya son visibles. El control de órdenes de servicio y el panel financiero van a transformar nuestra operación. Un proyecto serio, con entrega comprometida.' },
+      ],
+    },
     contact: {
       tag: 'CONTACTO',
       title: 'Trabajemos',
@@ -1132,21 +1168,21 @@ const t = {
           { q: '¿Necesito proporcionar textos e imágenes?', a: 'Si ya los tienes, ¡genial! Si no, puedo orientarte sobre lo que se necesita o podemos trabajar juntos en la creación del contenido estratégico que convierte.' },
           { q: '¿El sitio funciona bien en celulares?', a: 'Por supuesto. Todos mis proyectos son 100% responsivos, adaptándose perfectamente a computadoras, tablets y smartphones.' },
           { q: '¿Cómo funciona el hosting y el dominio?', a: 'Te ayudo en todo el proceso de compra del dominio y en la elección del mejor hosting, garantizando que el sitio esté en línea de forma segura.' },
-          { q: '¿Tendré soporte después de la entrega?', a: 'Sí. Ofrezco soporte por 7 días después de la entrega para garantizar que todo funcione como se esperaba y responder cualquier duda que surja.' },
+          { q: '¿Tendré soporte después de la entrega?', a: 'Sí. Tienes 30 días de soporte después de la entrega: corrijo sin costo cualquier error de lo acordado y respondo tus dudas de uso. Los cambios y funciones nuevas se cotizan aparte.' },
         ],
         apps: [
           { q: '¿Cuánto tiempo lleva desarrollar una app?', a: 'Depende de la complejidad de las funcionalidades. Una app simple lleva de 3 a 5 semanas, mientras que soluciones más completas pueden llevar de 6 a 10 semanas.' },
           { q: '¿Necesito cuentas de usuario y login?', a: 'Sí, la mayoría de las apps web incluyen autenticación de usuarios. Defino junto contigo el flujo de registro, inicio de sesión y permisos de acceso.' },
           { q: '¿La app funciona bien en celulares y tablets?', a: 'Sí, desarrollo interfaces responsivas que funcionan perfectamente en cualquier dispositivo, sin necesidad de publicar en tiendas de aplicaciones.' },
           { q: '¿Cómo funciona el hosting de la app?', a: 'Me encargo de toda la configuración de hosting e infraestructura para que tu app esté disponible con seguridad y buen rendimiento.' },
-          { q: '¿Tendré soporte después de la entrega de la app?', a: '¡Sí! Ofrezco soporte por 7 días después de la entrega, y también podemos acordar mantenimiento continuo según la necesidad.' },
+          { q: '¿Tendré soporte después de la entrega de la app?', a: 'Sí. Tienes 30 días de soporte después de la entrega, con corrección sin costo de cualquier error de lo acordado. Después, podemos acordar mantenimiento continuo según la necesidad.' },
         ],
         sistemas: [
           { q: '¿Cuánto tiempo lleva desarrollar un sistema?', a: 'Depende de la complejidad de los módulos e integraciones. Sistemas más simples llevan de 4 a 6 semanas; proyectos con varios módulos pueden llevar de 2 a 3 meses.' },
           { q: '¿Es posible migrar mis datos de hojas de cálculo al sistema?', a: 'Sí, puedo estructurar la importación de tus datos actuales al nuevo sistema, evitando retrabajo durante el cambio.' },
           { q: '¿El sistema controla diferentes niveles de acceso?', a: 'Sí, defino perfiles de usuario con permisos específicos, garantizando que cada persona acceda solo a lo que necesita.' },
           { q: '¿Cómo funciona el hosting y la seguridad de los datos?', a: 'Me encargo del hosting y de las buenas prácticas de seguridad para mantener los datos de tu negocio protegidos y disponibles.' },
-          { q: '¿Tendré soporte después de la entrega del sistema?', a: '¡Sí! Ofrezco soporte por 7 días después de la entrega y puedo continuar dando mantenimiento conforme el sistema evoluciona.' },
+          { q: '¿Tendré soporte después de la entrega del sistema?', a: 'Sí. Tienes 30 días de soporte después de la entrega, con corrección sin costo de cualquier error de lo acordado. Después, puedo seguir dando mantenimiento a medida que el sistema evoluciona.' },
         ],
         whatsapp: [
           { q: '¿El agente funciona en el número que ya uso?', a: 'En la mayoría de los casos, sí. Uso la API oficial de WhatsApp, de Meta, que evita bloqueos. En la conversación inicial verifico si tu número se puede usar o si conviene un número solo para la atención.' },
