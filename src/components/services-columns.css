@@ -1,0 +1,379 @@
+/* SERVIÇOS EM 3 COLUNAS — aparelho em cima, funcionalidades embaixo */
+
+.svc .skills-header {
+  margin-bottom: 72px;
+}
+
+.svc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1340px;
+  margin: 0 auto;
+}
+
+.svc-col {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding: 44px 24px 12px;
+  text-align: left;
+  background: rgba(255, 255, 255, .03);
+  border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 18px;
+  transition: border-color .3s ease;
+}
+
+/* Filete no topo, acende no hover */
+.svc-col::before {
+  content: '';
+  position: absolute;
+  inset: -1px -1px auto;
+  height: 18px;
+  border-top: 3px solid rgba(255, 255, 255, .16);
+  border-radius: 18px 18px 0 0;
+  pointer-events: none;
+  transition: border-color .3s ease;
+}
+
+.svc-col:hover {
+  border-color: rgba(36, 233, 161, .25);
+}
+
+.svc-col:hover::before {
+  border-top-color: #24e9a1;
+}
+
+/* Mesma altura nas três, com os aparelhos apoiados na mesma linha */
+.svc-visual {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 305px;
+  /* O desenho tem margem interna, então pode passar do padding do card */
+  margin: 0 -36px;
+}
+
+.svc-visual .bp-wrap--laptop {
+  max-width: 455px;
+}
+
+.svc-visual .bp-wrap--phone {
+  max-width: 200px;
+}
+
+.svc-visual .bp-wrap--monitor {
+  max-width: 385px;
+}
+
+.svc-tech {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  list-style: none;
+  margin: 16px 0 20px;
+  padding: 0;
+}
+
+/* Aqui as bolinhas ficam paradas e alinhadas (sem o balanço do float) */
+.svc-tech .tech-float-icon {
+  animation: none;
+}
+
+/* Letreiro: cápsula centrada na borda de cima do card, metade dentro e
+   metade fora. Fundo opaco pra cobrir a borda atrás dela. */
+.svc .svc-sign {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  padding: 10px 32px 11px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background:
+    linear-gradient(#1b1226, #14151d) padding-box,
+    linear-gradient(90deg, #be1bd7, #24e9a1) border-box;
+  box-shadow: 0 0 26px rgba(190, 27, 215, .32), 0 8px 22px rgba(0, 0, 0, .45);
+  color: #fff;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.1;
+  white-space: nowrap;
+  transition: box-shadow .3s ease;
+}
+
+.svc .svc-col:hover .svc-sign {
+  box-shadow: 0 0 30px rgba(36, 233, 161, .4), 0 8px 22px rgba(0, 0, 0, .45);
+}
+
+.svc .svc-desc {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #c9c9c9;
+  text-align: center;
+  text-wrap: balance;
+  /* 2 linhas reservadas, pras listas começarem na mesma altura */
+  min-height: 47px;
+  margin: 0 0 22px;
+}
+
+/* --svc-text: altura do texto aberto. Com tudo fechado, esse espaço é dividido
+   entre as 4 linhas (um pouco mais altas); quando uma abre, as outras
+   encolhem. A altura total é sempre a mesma, então nada pula na página. */
+.svc-features {
+  --svc-text: 80px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid rgba(255, 255, 255, .08);
+}
+
+.svc-feature {
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.svc-feature-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: calc(11px + var(--svc-text) / 8) 4px;
+  transition: padding .35s ease;
+  background: none;
+  border: 0;
+  border-radius: 8px;
+  color: #e4e4f0;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.svc-features--has-open .svc-feature-head {
+  padding-block: 11px;
+}
+
+.svc-feature-head:focus-visible {
+  outline: 2px solid #24e9a1;
+  outline-offset: -2px;
+}
+
+.svc-feature-title {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color .25s ease;
+}
+
+.svc-feature-arrow {
+  font-size: 11px;
+  color: #9ca3af;
+  transition: transform .35s ease, color .25s ease;
+}
+
+.svc-feature--open .svc-feature-title,
+.svc-feature--open .svc-feature-arrow {
+  color: #24e9a1;
+}
+
+.svc-feature--open .svc-feature-arrow {
+  transform: rotate(180deg);
+}
+
+.svc-feature-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition: grid-template-rows .35s ease, opacity .3s ease, visibility .35s;
+}
+
+.svc-feature--open .svc-feature-body {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+}
+
+.svc-feature-body > div {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.svc .svc-feature-body p {
+  box-sizing: border-box;
+  min-height: var(--svc-text);
+  margin: 0;
+  padding: 0 4px 14px 46px;
+  font-size: 14px;
+  line-height: 22px;
+  color: #c9c9c9;
+}
+
+/* Botão sempre no rodapé da coluna */
+.svc-col .importance-cta {
+  margin-top: auto;
+}
+
+/* SERVIÇOS AVULSOS — linhas largas abaixo das 3 colunas */
+.svc-extras {
+  max-width: 1340px;
+  margin: 24px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.svc-extra {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 26px;
+  background: rgba(255, 255, 255, .03);
+  border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 16px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color .3s ease, background .3s ease;
+}
+
+.svc-extra:hover,
+.svc-extra:focus-visible {
+  background: rgba(36, 233, 161, .05);
+  border-color: rgba(36, 233, 161, .35);
+}
+
+.svc-extra:focus-visible {
+  outline: 2px solid #24e9a1;
+  outline-offset: 2px;
+}
+
+.svc-extra-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(36, 233, 161, .1);
+  color: #24e9a1;
+  font-size: 22px;
+}
+
+.svc-extra-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.svc-extra-text strong {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.svc-extra-text span {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #c9c9c9;
+}
+
+.svc-extra-cta {
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #24e9a1;
+  white-space: nowrap;
+}
+
+.svc-extra-cta i {
+  margin-left: 6px;
+  transition: transform .3s ease;
+}
+
+.svc-extra:hover .svc-extra-cta i {
+  transform: translateX(4px);
+}
+
+/* Colunas mais estreitas: a descrição passa a ter 3 linhas */
+@media (max-width: 1300px) {
+  .svc .svc-desc {
+    min-height: 70px;
+  }
+}
+
+@media (max-width: 1150px) {
+  .svc-grid {
+    gap: 16px;
+  }
+
+  .svc-col {
+    padding: 44px 18px 8px;
+  }
+
+  .svc-visual {
+    margin: 0 -26px;
+  }
+
+  .svc-features {
+    --svc-text: 102px;
+  }
+
+  .svc .svc-feature-body p {
+    padding-left: 4px;
+  }
+}
+
+/* Tablet e celular: uma coluna embaixo da outra */
+@media (max-width: 900px) {
+  .svc-grid {
+    grid-template-columns: minmax(0, 480px);
+    justify-content: center;
+    gap: 56px;
+  }
+
+  .svc-visual {
+    height: auto;
+  }
+
+  .svc .svc-desc {
+    min-height: 0;
+  }
+
+  .svc-features {
+    --svc-text: 80px;
+  }
+
+  .svc-extras {
+    max-width: 480px;
+  }
+
+  .svc-extra {
+    flex-wrap: wrap;
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .svc-extra-text {
+    flex-basis: calc(100% - 62px);
+  }
+
+  .svc-extra-cta {
+    margin-left: 62px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svc-feature-head,
+  .svc-feature-body,
+  .svc-feature-arrow {
+    transition: none;
+  }
+}

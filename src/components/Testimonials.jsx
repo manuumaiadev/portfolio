@@ -58,27 +58,11 @@ export default function Testimonials() {
       margin: '0 auto',
     },
     left: { display: 'flex', flexDirection: 'column', gap: '20px' },
-    tag: {
-      display: 'inline-block',
-      color: '#24e9a1',
-      fontSize: '12px',
-      fontWeight: 600,
-      letterSpacing: '3px',
-      textTransform: 'uppercase',
-      padding: '5px 14px',
-      border: '1px solid rgba(36,233,161,0.3)',
-      borderRadius: '20px',
-      background: 'rgba(36,233,161,0.06)',
-      width: 'fit-content',
-    },
-    h2: { fontSize: isMobile ? '28px' : '42px', fontWeight: 700, color: '#fff', margin: 0, lineHeight: 1.2 },
-    h2Span: {
-      background: 'linear-gradient(90deg,#be1bd7,#24e9a1)',
-      WebkitBackgroundClip: 'text',
-      backgroundClip: 'text',
-      WebkitTextFillColor: 'transparent',
-    },
-    subtitle: { color: '#9ca3af', fontSize: '16px', lineHeight: 1.7, margin: 0 },
+    // aparência vem de .section-tag; aqui só o encaixe na coluna flex
+    tag: { alignSelf: 'flex-start', marginBottom: '4px' },
+    // título e subtítulo: estilo padrão de .section-tag + h2 (style.css)
+    h2: { margin: 0 },
+    subtitle: { margin: 0 },
     nav: { display: 'flex', alignItems: 'center', gap: '16px', marginTop: '8px' },
     prevBtn: {
       width: '40px', height: '40px', borderRadius: '50%',
@@ -138,9 +122,9 @@ export default function Testimonials() {
 
         {/* ESQUERDA */}
         <div style={s.left}>
-          <span style={s.tag}>DEPOIMENTOS</span>
+          <span className="section-tag" style={s.tag}>DEPOIMENTOS</span>
           <h2 style={s.h2}>
-            O que dizem os <span style={s.h2Span}>clientes</span>
+            O que dizem os <span>clientes</span>
           </h2>
           <p style={s.subtitle}>
             A satisfação de quem confiou no meu trabalho é o melhor portfólio.

@@ -1,68 +1,88 @@
-const cards = [
-  {
-    tag: 'Sites',
-    title: 'Sites e landing pages que geram resultado',
-    desc: 'Páginas rápidas, responsivas e com foco em conversão — para empresas e profissionais que precisam de presença digital de verdade.',
-    techs: ['HTML', 'CSS', 'JavaScript'],
-    icon: (
-      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="2" y="6" width="28" height="20" rx="3" stroke="#24e9a1" strokeWidth="2"/>
-        <line x1="2" y1="12" x2="30" y2="12" stroke="#24e9a1" strokeWidth="2"/>
-        <circle cx="7" cy="9" r="1.5" fill="#24e9a1"/>
-        <circle cx="12" cy="9" r="1.5" fill="#24e9a1"/>
-        <circle cx="17" cy="9" r="1.5" fill="#24e9a1"/>
-        <line x1="8" y1="19" x2="20" y2="19" stroke="#24e9a1" strokeWidth="1.5" strokeLinecap="round"/>
-        <line x1="8" y1="22" x2="14" y2="22" stroke="rgba(36,233,161,0.5)" strokeWidth="1.5" strokeLinecap="round"/>
-      </svg>
-    ),
-  },
-  {
-    tag: 'Apps',
-    title: 'Aplicações web interativas e escaláveis',
-    desc: 'Interfaces React com componentes bem estruturados, navegação fluida e experiência consistente em qualquer dispositivo.',
-    techs: ['React', 'JavaScript', 'CSS'],
-    icon: (
-      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <path d="M16 4L28 10L16 16L4 10L16 4Z" stroke="#24e9a1" strokeWidth="2" strokeLinejoin="round"/>
-        <path d="M4 16L16 22L28 16" stroke="#24e9a1" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-        <path d="M4 22L16 28L28 22" stroke="rgba(36,233,161,0.55)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-      </svg>
-    ),
-  },
-  {
-    tag: 'Sistemas',
-    title: 'Painéis e sistemas que simplificam operações',
-    desc: 'Front-end de ERPs, dashboards e ferramentas internas — organizados, funcionais e pensados para quem usa todos os dias.',
-    techs: ['React', 'SQL', 'Node.js'],
-    icon: (
-      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="4" y="19" width="6" height="9" rx="1.5" stroke="#24e9a1" strokeWidth="2"/>
-        <rect x="13" y="11" width="6" height="17" rx="1.5" stroke="#24e9a1" strokeWidth="2"/>
-        <rect x="22" y="4" width="6" height="24" rx="1.5" stroke="#24e9a1" strokeWidth="2"/>
-        <line x1="2" y1="30" x2="30" y2="30" stroke="#24e9a1" strokeWidth="2" strokeLinecap="round"/>
-      </svg>
-    ),
-  },
+import { Link } from 'react-router-dom'
+import { useLang } from '../i18n/LangContext'
+import t from '../i18n/translations'
+import BlueprintMockup from './BlueprintMockup'
+import FloatingTech from './FloatingTech'
+
+// Um tipo de aparelho por categoria — exibido como diagrama blueprint
+// (contorno pontilhado + anotações flutuantes), não mais screenshot real.
+const preview = [
+  { device: 'laptop' },
+  { device: 'phone' },
+  { device: 'monitor' },
+]
+
+// Usado só pra buscar o CTA ("Quero meu site/app/sistema") em
+// t[lang].importance — o "por que investir" (pontos positivos/negativos)
+// desse mesmo bloco não é mais exibido aqui, só na página de Contratar.
+const whyKeys = ['sites', 'apps', 'sistemas']
+
+// As 4 principais tecnologias de cada tipo de card — mesmos nomes usados em
+// TechMarquee/TECH_MARKS (mesmo arsenal do techCategories), por isso não
+// dependem de idioma. São exibidas como bolinhas flutuando ao redor do
+// mockup (FloatingTech), por isso só as mais representativas de cada tipo:
+// Sites → front-end puro; Apps → front-end + Node por trás; Sistemas →
+// back-end e banco de dados.
+const cardTech = [
+  ['HTML', 'CSS', 'JavaScript', 'React'],
+  ['React', 'TypeScript', 'Node.js', 'JavaScript'],
+  ['Node.js', 'PostgreSQL', 'Python', 'JavaScript'],
+]
+
+// Ícones dos cards de pontos — um por termo, na mesma ordem de labels/points
+// de cada card. Não dependem de idioma, por isso ficam fora do translations.
+const pointIcons = [
+  ['fa-pen-ruler', 'fa-magnifying-glass-chart', 'fa-bolt', 'fa-mobile-screen-button'],
+  ['fa-hand-pointer', 'fa-cubes', 'fa-route', 'fa-arrow-trend-up'],
+  ['fa-database', 'fa-gears', 'fa-chart-line', 'fa-plug'],
 ]
 
 export default function Services() {
+  const { lang } = useLang()
+  const s = t[lang].services
+
   return (
     <section className="skills" id="servicos">
       <div className="skills-container">
         <div className="skills-header" data-reveal="up">
-          <span className="section-tag">SERVIÇOS</span>
-          <h2>Transformo ideias em <span>soluções web</span> reais</h2>
-          <p className="section-subtitle">Desenvolvo interfaces modernas com foco em usabilidade, performance e resultado — seja um site, uma aplicação ou um sistema completo.</p>
+          <span className="section-tag">{s.tag}</span>
+          <h2>{s.title} <span>{s.titleSpan}</span> {s.titleEnd}</h2>
         </div>
-        <div className="skills-grid">
-          {cards.map(c => (
-            <div className="skill-card" data-reveal="up" key={c.title}>
-              <div className="skill-icon">{c.icon}</div>
-              <span className="skill-card-tag">{c.tag}</span>
-              <h3>{c.title}</h3>
-              <p>{c.desc}</p>
-              <div className="project-tags skill-card-techs">
-                {c.techs.map(t => <span key={t}>{t}</span>)}
+        <div className="skills-grid" data-reveal="up">
+          {s.cards.map((c, idx) => (
+            <div className="skill-row" key={idx}>
+              <div className="skill-row-header">
+                <div className="skill-row-visual">
+                  <span className="skill-card-tag">{c.tag}</span>
+                  <div className={`skill-mockup-wrap skill-mockup-wrap--${preview[idx].device}`}>
+                    <BlueprintMockup device={preview[idx].device} labels={c.labels} />
+                    {/* Sempre do lado de fora do aparelho, oposto ao texto —
+                        nas linhas normais (Sites, Sistemas) o aparelho fica
+                        à esquerda e o texto à direita, então as bolinhas vão
+                        pra esquerda; na linha invertida (Apps) é o oposto. */}
+                    <FloatingTech items={cardTech[idx]} side={idx % 2 === 1 ? 'right' : 'left'} />
+                  </div>
+                </div>
+                <div className="skill-row-info">
+                  <div className="skill-row-points-grid">
+                    {c.points.map((p, i) => (
+                      <div className="point-card" key={p.term}>
+                        <div className="point-card-head">
+                          <span className="point-card-icon">
+                            <i className={`fa-solid ${pointIcons[idx][i]}`} aria-hidden="true" />
+                          </span>
+                          <h4>{p.term}</h4>
+                        </div>
+                        <p>{p.text}</p>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="importance-cta">
+                    <Link to={`/orcamento?tipo=${whyKeys[idx]}`} className="importance-button">
+                      {t[lang].importance[whyKeys[idx]].cta}
+                    </Link>
+                  </div>
+                </div>
               </div>
             </div>
           ))}

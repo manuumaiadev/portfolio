@@ -1,18 +1,33 @@
+import { Link } from 'react-router-dom'
+import { useLang } from '../i18n/LangContext'
+import t from '../i18n/translations'
+
 export default function CtaFinal() {
-  function openModal() {
-    document.getElementById('modal-contato')?.classList.add('active')
-    document.body.style.overflow = 'hidden'
-  }
+  const { lang } = useLang()
+  const g = t[lang].pathGate
+
   return (
-    <section className="cta-final" id="contato">
-      <div className="cta-final-inner" data-reveal="up">
-        <span className="section-tag">VAMOS TRABALHAR JUNTOS</span>
-        <h2>Pronto para ter um site que <span>vende de verdade?</span></h2>
-        <div className="cta-final-buttons">
-          <a href="https://wa.me/5583988266185?text=Olá,%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20um%20orçamento." target="_blank" rel="noreferrer" className="cta-btn-primary">
-            <i className="fa-brands fa-whatsapp" /> Solicitar orçamento
-          </a>
-          <button className="cta-btn-secondary" onClick={openModal}>Enviar mensagem</button>
+    <section className="path-gate" id="contato">
+      <div className="path-gate-inner" data-reveal="up">
+        <span className="section-tag">{g.tag}</span>
+        <h2>{g.title} <span>{g.titleSpan}</span></h2>
+        <div className="path-gate-cards">
+          <Link to="/projetos" className="path-gate-card path-gate-card-accent">
+            <span className="path-gate-card-icon">
+              <i className="fa-solid fa-user" aria-hidden="true" />
+            </span>
+            <h3>{g.recruiter.title}</h3>
+            <p>{g.recruiter.desc}</p>
+            <span className="path-gate-card-cta">{g.recruiter.btn} <i className="fa-solid fa-arrow-right" aria-hidden="true" /></span>
+          </Link>
+          <Link to="/orcamento" className="path-gate-card path-gate-card-highlight">
+            <span className="path-gate-card-icon">
+              <i className="fa-solid fa-briefcase" aria-hidden="true" />
+            </span>
+            <h3>{g.business.title}</h3>
+            <p>{g.business.desc}</p>
+            <span className="path-gate-card-cta">{g.business.btn} <i className="fa-solid fa-arrow-right" aria-hidden="true" /></span>
+          </Link>
         </div>
       </div>
     </section>

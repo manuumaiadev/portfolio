@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 
 const items = [
   { target: 7,  suffix: '+', label: 'Projetos no GitHub' },
-  { target: 17, suffix: '+', label: 'Tecnologias dominadas' },
+  { target: 15, suffix: '+', label: 'Tecnologias dominadas' },
   { target: 2,  suffix: '+', label: 'Anos desenvolvendo' },
   { target: 2,  suffix: '',  label: 'Sistemas em produção' },
 ]
