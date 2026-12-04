@@ -289,7 +289,10 @@
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
-  color: #24e9a1;
+  /* mesma cor do "Quero meu site/app/sistema" (.importance-button:
+     #03e9f4 + hue-rotate 270deg), para o tom sair idêntico */
+  color: #03e9f4;
+  filter: hue-rotate(270deg);
   white-space: nowrap;
 }
 
