@@ -2963,6 +2963,11 @@ section[id] {
   width: 700px;
   height: 460px;
   background: radial-gradient(ellipse at center, rgba(36, 233, 161, .14) 0%, rgba(190, 27, 215, .08) 45%, transparent 75%);
+  /* o brilho começa 60px acima da seção e o overflow:hidden cortava ele
+     reto na borda, deixando uma linha. A máscara zera o brilho até a
+     borda (60px) e vai acendendo aos poucos até o meio dele. */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 60px, #000 230px);
+  mask-image: linear-gradient(to bottom, transparent 60px, #000 230px);
   pointer-events: none;
   z-index: -1;
 }
